@@ -1,5 +1,11 @@
 # Unite Devz
 
+<p align="left">
+  <a href="https://github.com/unitedevz"><img src="https://img.shields.io/badge/INDEPENDENT-ENGINEERING-7657E8?style=for-the-badge&labelColor=191725" alt="Independent engineering"></a>
+  <a href="https://github.com/orgs/unitedevz/repositories"><img src="https://img.shields.io/badge/SOFTWARE-TOOLS%20%26%20EXPERIMENTS-9692A5?style=for-the-badge&labelColor=191725" alt="Software, tools, and experiments"></a>
+  <a href="https://github.com/unitedevz/.github/blob/main/CONTRIBUTING.md"><img src="https://img.shields.io/badge/CONTRIBUTIONS-WELCOME-7657E8?style=for-the-badge&labelColor=191725" alt="Contributions welcome"></a>
+</p>
+
 **Independent minds. Shared engineering.**
 
 Unite Devz is an independent, hybrid engineering organization bringing developers together to build software, developer tools, applications, platforms, and experimental solutions across technologies.

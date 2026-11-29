@@ -1,0 +1,36 @@
+name: Organization collaboration interest
+description: Tell us what interests you about collaborating with Unite Devz
+ title: "[Collaboration]: "
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Use this form to introduce your interest in collaborating with Unite Devz. This is a public issue: do not include private or sensitive personal information. Submitting a request does not guarantee organization membership; maintainers will follow up if there is a relevant opportunity.
+  - type: textarea
+    id: motivation
+    attributes:
+      label: What interests you about Unite Devz?
+      description: Share what brought you here and what kind of collaboration you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: interests
+    attributes:
+      label: Projects or areas of interest
+      description: Which Unite Devz projects or engineering areas would you like to explore?
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: Relevant experience or work
+      description: Share relevant experience, a project, or skills you would like to contribute. All experience levels are welcome.
+    validations:
+      required: false
+  - type: textarea
+    id: links
+    attributes:
+      label: Relevant links
+      description: Optional links to public work or profiles. Do not share private contact details or confidential material.
+    validations:
+      required: false
