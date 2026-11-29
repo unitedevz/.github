@@ -1,0 +1,43 @@
+name: Feature request
+description: Propose a practical improvement for a Unite Devz project
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Describe a concrete problem or use case. Check existing issues and project documentation first; proposals should explain who benefits and why the change fits this project.
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Problem or use case
+      description: What practical need or user problem would this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed solution
+      description: Describe a focused approach. It is fine to discuss the goal without dictating implementation details.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: What alternatives or workarounds have you considered?
+    validations:
+      required: false
+  - type: textarea
+    id: benefits
+    attributes:
+      label: Expected benefits
+      description: Who would benefit, and how could the result be evaluated?
+    validations:
+      required: true
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Add examples, constraints, or links that help clarify the proposal.
+    validations:
+      required: false

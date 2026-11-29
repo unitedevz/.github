@@ -1,0 +1,64 @@
+name: Bug report
+description: Report a reproducible problem in a Unite Devz project
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Use this form for a specific, reproducible problem. Check existing issues first and include the project and version where possible.
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the problem
+      description: What happened, and why is it a problem?
+      placeholder: A concise description of the unexpected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Provide the smallest sequence of steps that reproduces the problem.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and versions
+      description: Include relevant project version, operating system, runtime, browser, or other environment details.
+      placeholder: Project/version, OS, runtime or browser, and relevant dependency versions.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs or screenshots
+      description: Add relevant logs or screenshots. Remove secrets and personal information before posting.
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Anything else that may help reproduce or understand the problem.
+    validations:
+      required: false
